@@ -1,0 +1,59 @@
+page {
+  background-color: #e8eef5;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  min-height: 100vh;
+}
+
+.container {
+  padding: 24rpx;
+  box-sizing: border-box;
+}
+
+.neumorph-card {
+  background: #e8eef5;
+  border-radius: 24rpx;
+  box-shadow: 10rpx 10rpx 20rpx #c5ccd6,
+              -10rpx -10rpx 20rpx #ffffff;
+}
+
+.neumorph-inset {
+  background: #e8eef5;
+  border-radius: 20rpx;
+  box-shadow: inset 6rpx 6rpx 12rpx #c5ccd6,
+              inset -6rpx -6rpx 12rpx #ffffff;
+}
+
+.btn-primary {
+  background: linear-gradient(145deg, #b89cff, #9678e6);
+  color: white;
+  border-radius: 20rpx;
+  height: 96rpx;
+  line-height: 96rpx;
+  font-size: 32rpx;
+  font-weight: 500;
+  border: none;
+  box-shadow: 8rpx 8rpx 16rpx #c5ccd6,
+              -8rpx -8rpx 16rpx #ffffff;
+}
+
+.btn-primary::after {
+  border: none;
+}
+
+.btn-primary:active {
+  background: linear-gradient(145deg, #9678e6, #b89cff);
+  box-shadow: inset 4rpx 4rpx 8rpx #7a5dc0,
+              inset -4rpx -4rpx 8rpx #d4b8ff;
+}
+
+.text-primary {
+  color: #a78bfa;
+}
+
+.text-secondary {
+  color: #718096;
+}
+
+.text-dark {
+  color: #4a5568;
+}

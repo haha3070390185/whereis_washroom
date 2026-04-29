@@ -1,0 +1,142 @@
+.map-container {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  background: #e8eef5;
+}
+
+.map {
+  width: 100%;
+  height: 100%;
+}
+
+.info-panel {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #e8eef5;
+  border-radius: 40rpx 40rpx 0 0;
+  padding: 40rpx;
+  box-shadow: 0 -8rpx 24rpx rgba(197, 204, 214, 0.4);
+}
+
+.toilet-info {
+  margin-bottom: 32rpx;
+}
+
+.toilet-name {
+  display: flex;
+  align-items: center;
+  font-size: 38rpx;
+  font-weight: 600;
+  color: #4a5568;
+  margin-bottom: 24rpx;
+  padding-left: 8rpx;
+}
+
+.toilet-name .icon {
+  margin-right: 16rpx;
+  font-size: 44rpx;
+}
+
+.route-info {
+  display: flex;
+  background: #e8eef5;
+  border-radius: 24rpx;
+  padding: 28rpx;
+  box-shadow: inset 4rpx 4rpx 8rpx #c5ccd6,
+              inset -4rpx -4rpx 8rpx #ffffff;
+}
+
+.route-item {
+  flex: 1;
+  text-align: center;
+}
+
+.route-item:not(:last-child) {
+  border-right: none;
+  position: relative;
+}
+
+.route-item:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1rpx;
+  height: 60%;
+  background: linear-gradient(to bottom, transparent, #d1d9e3, transparent);
+}
+
+.route-label {
+  display: block;
+  font-size: 24rpx;
+  color: #718096;
+  margin-bottom: 10rpx;
+  font-weight: 400;
+}
+
+.route-value {
+  display: block;
+  font-size: 34rpx;
+  color: #a78bfa;
+  font-weight: 600;
+}
+
+.action-buttons {
+  display: flex;
+}
+
+.btn-navigate {
+  flex: 1;
+  background: linear-gradient(145deg, #b89cff, #9678e6);
+  color: white;
+  border-radius: 24rpx;
+  height: 104rpx;
+  line-height: 104rpx;
+  font-size: 34rpx;
+  font-weight: 600;
+  border: none;
+  box-shadow: 8rpx 8rpx 16rpx #c5ccd6,
+              -8rpx -8rpx 16rpx #ffffff;
+}
+
+.btn-navigate::after {
+  border: none;
+}
+
+.btn-navigate:active {
+  background: linear-gradient(145deg, #9678e6, #b89cff);
+  box-shadow: inset 4rpx 4rpx 8rpx #7a5dc0,
+              inset -4rpx -4rpx 8rpx #d4b8ff;
+}
+
+.loading-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(232, 238, 245, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.loading-content {
+  background: #e8eef5;
+  border-radius: 32rpx;
+  padding: 48rpx 72rpx;
+  text-align: center;
+  box-shadow: 12rpx 12rpx 24rpx #c5ccd6,
+              -12rpx -12rpx 24rpx #ffffff;
+}
+
+.loading-text {
+  font-size: 30rpx;
+  color: #718096;
+  font-weight: 500;
+}

@@ -1,0 +1,43 @@
+<view class="map-container">
+  <map
+    id="routeMap"
+    class="map"
+    longitude="{{centerLng}}"
+    latitude="{{centerLat}}"
+    scale="{{scale}}"
+    markers="{{markers}}"
+    polyline="{{polyline}}"
+    show-location="{{true}}"
+  ></map>
+
+  <view class="info-panel">
+    <view class="toilet-info">
+      <view class="toilet-name">
+        <text class="icon">🚽</text>
+        <text>{{toiletName}}</text>
+      </view>
+      <view class="route-info" wx:if="{{routeData}}">
+        <view class="route-item">
+          <text class="route-label">距离</text>
+          <text class="route-value">{{routeData.distance}}</text>
+        </view>
+        <view class="route-item">
+          <text class="route-label">预计时间</text>
+          <text class="route-value">{{routeData.duration}}</text>
+        </view>
+      </view>
+    </view>
+
+    <view class="action-buttons">
+      <button class="btn-navigate" bindtap="openMapNavigation">
+        打开导航
+      </button>
+    </view>
+  </view>
+
+  <view class="loading-overlay" wx:if="{{loading}}">
+    <view class="loading-content">
+      <text class="loading-text">正在规划路线...</text>
+    </view>
+  </view>
+</view>
