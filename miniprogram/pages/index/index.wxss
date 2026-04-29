@@ -1,0 +1,198 @@
+.header {
+  text-align: center;
+  padding: 40rpx 0;
+}
+
+.title {
+  font-size: 48rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 16rpx;
+}
+
+.subtitle {
+  font-size: 28rpx;
+  color: #999;
+}
+
+.location-section {
+  background: white;
+  border-radius: 16rpx;
+  padding: 40rpx;
+  margin: 20rpx;
+  text-align: center;
+  box-shadow: 0 4rpx 20rpx rgba(0, 0, 0, 0.05);
+}
+
+.location-icon {
+  width: 120rpx;
+  height: 120rpx;
+  background: #e6f4ff;
+  border-radius: 50%;
+  margin: 0 auto 30rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.location-icon text {
+  font-size: 60rpx;
+  color: #1677FF;
+}
+
+.location-text text {
+  display: block;
+  font-size: 32rpx;
+  color: #333;
+  margin-bottom: 10rpx;
+}
+
+.location-desc {
+  font-size: 26rpx !important;
+  color: #999 !important;
+}
+
+.search-section {
+  background: white;
+  border-radius: 16rpx;
+  padding: 30rpx;
+  margin: 20rpx;
+  box-shadow: 0 4rpx 20rpx rgba(0, 0, 0, 0.05);
+}
+
+.location-info,
+.search-radius {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20rpx;
+}
+
+.location-info .label,
+.search-radius .label {
+  font-size: 28rpx;
+  color: #666;
+  width: 160rpx;
+}
+
+.location-info .value,
+.search-radius .value {
+  font-size: 28rpx;
+  color: #333;
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.result-section {
+  margin: 20rpx;
+}
+
+.result-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20rpx;
+}
+
+.result-title {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+}
+
+.result-count {
+  font-size: 24rpx;
+  color: #999;
+}
+
+.washroom-list {
+  background: white;
+  border-radius: 16rpx;
+  overflow: hidden;
+  box-shadow: 0 4rpx 20rpx rgba(0, 0, 0, 0.05);
+}
+
+.washroom-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30rpx;
+  border-bottom: 1rpx solid #f0f0f0;
+}
+
+.washroom-item:last-child {
+  border-bottom: none;
+}
+
+.washroom-item:active {
+  background: #f9f9f9;
+}
+
+.washroom-info {
+  flex: 1;
+  margin-right: 20rpx;
+}
+
+.washroom-name {
+  font-size: 30rpx;
+  color: #333;
+  font-weight: 500;
+  margin-bottom: 10rpx;
+}
+
+.washroom-address {
+  font-size: 24rpx;
+  color: #999;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.washroom-distance {
+  display: flex;
+  align-items: center;
+}
+
+.distance-value {
+  font-size: 28rpx;
+  color: #1677FF;
+  font-weight: 500;
+}
+
+.arrow {
+  font-size: 36rpx;
+  color: #ccc;
+  margin-left: 10rpx;
+}
+
+.empty-section {
+  text-align: center;
+  padding: 80rpx 40rpx;
+}
+
+.empty-icon {
+  font-size: 100rpx;
+  margin-bottom: 30rpx;
+}
+
+.empty-text {
+  font-size: 32rpx;
+  color: #666;
+  margin-bottom: 16rpx;
+}
+
+.empty-tip {
+  font-size: 26rpx;
+  color: #999;
+}
+
+.loading-section {
+  text-align: center;
+  padding: 60rpx;
+}
+
+.loading-text {
+  font-size: 28rpx;
+  color: #999;
+}

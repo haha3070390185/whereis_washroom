@@ -1,0 +1,62 @@
+<view class="container">
+  <view class="header">
+    <view class="title">附近公共厕所</view>
+    <view class="subtitle">快速找到您身边的卫生间</view>
+  </view>
+
+  <view class="location-section" wx:if="{{!userLocation}}">
+    <view class="location-icon">
+      <text class="iconfont icon-location"></text>
+    </view>
+    <view class="location-text">
+      <text>需要获取您的位置信息</text>
+      <text class="location-desc">以便搜索附近的公共厕所</text>
+    </view>
+    <button class="btn-primary" bindtap="getLocation">
+      获取位置
+    </button>
+  </view>
+
+  <view class="search-section" wx:if="{{userLocation}}">
+    <view class="location-info">
+      <text class="label">当前位置：</text>
+      <text class="value">{{address || '获取中...'}}</text>
+    </view>
+    <view class="search-radius">
+      <text class="label">搜索范围：</text>
+      <text class="value">{{searchRadius}}米</text>
+    </view>
+    <button class="btn-primary" bindtap="searchNearbyWashrooms" loading="{{searching}}">
+      搜索附近厕所
+    </button>
+  </view>
+
+  <view class="result-section" wx:if="{{washroomList.length > 0}}">
+    <view class="result-header">
+      <text class="result-title">附近厕所（共{{washroomList.length}}个）</text>
+      <text class="result-count">按距离排序</text>
+    </view>
+    <view class="washroom-list">
+      <view class="washroom-item" wx:for="{{washroomList}}" wx:key="id" bindtap="selectWashroom" data-item="{{item}}">
+        <view class="washroom-info">
+          <view class="washroom-name">{{item.title}}</view>
+          <view class="washroom-address">{{item.address}}</view>
+        </view>
+        <view class="washroom-distance">
+          <text class="distance-value">{{item.distanceText}}</text>
+          <text class="arrow">›</text>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <view class="empty-section" wx:if="{{userLocation && !searching && washroomList.length === 0 && hasSearched}}">
+    <view class="empty-icon">🚽</view>
+    <view class="empty-text">附近1公里内没有找到公共厕所</view>
+    <view class="empty-tip">请尝试扩大搜索范围</view>
+  </view>
+
+  <view class="loading-section" wx:if="{{searching}}">
+    <text class="loading-text">正在搜索附近的厕所...</text>
+  </view>
+</view>

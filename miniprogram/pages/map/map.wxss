@@ -1,0 +1,117 @@
+.map-container {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+}
+
+.map {
+  width: 100%;
+  height: 100%;
+}
+
+.info-panel {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: white;
+  border-radius: 24rpx 24rpx 0 0;
+  padding: 30rpx;
+  box-shadow: 0 -4rpx 20rpx rgba(0, 0, 0, 0.1);
+}
+
+.toilet-info {
+  margin-bottom: 30rpx;
+}
+
+.toilet-name {
+  display: flex;
+  align-items: center;
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20rpx;
+}
+
+.toilet-name .icon {
+  margin-right: 16rpx;
+  font-size: 40rpx;
+}
+
+.route-info {
+  display: flex;
+  background: #f5f7fa;
+  border-radius: 12rpx;
+  padding: 24rpx;
+}
+
+.route-item {
+  flex: 1;
+  text-align: center;
+}
+
+.route-item:not(:last-child) {
+  border-right: 1rpx solid #e5e5e5;
+}
+
+.route-label {
+  display: block;
+  font-size: 24rpx;
+  color: #999;
+  margin-bottom: 8rpx;
+}
+
+.route-value {
+  display: block;
+  font-size: 32rpx;
+  color: #1677FF;
+  font-weight: 500;
+}
+
+.action-buttons {
+  display: flex;
+}
+
+.btn-navigate {
+  flex: 1;
+  background: #1677FF;
+  color: white;
+  border-radius: 12rpx;
+  height: 96rpx;
+  line-height: 96rpx;
+  font-size: 32rpx;
+  border: none;
+}
+
+.btn-navigate::after {
+  border: none;
+}
+
+.btn-navigate:active {
+  background: #0958d9;
+}
+
+.loading-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.loading-content {
+  background: white;
+  border-radius: 16rpx;
+  padding: 40rpx 60rpx;
+  text-align: center;
+}
+
+.loading-text {
+  font-size: 28rpx;
+  color: #666;
+}
