@@ -84,7 +84,7 @@ Page({
           
           const polyline = {
             points: data.polyline,
-            color: '#1677FF',
+            color: '#a78bfa',
             width: 6,
             arrowLine: true
           }
